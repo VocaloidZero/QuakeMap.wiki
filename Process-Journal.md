@@ -1,3 +1,13 @@
+# 3/1/2020
+
+***
+* [2D Top Down Map] added!
+![First attempt](https://i.imgur.com/VC4nMtA.jpg)
+First map design. In middle where all paths meet is an open area with a lava pit that holds the round of ammo needed for the Killer. The main halls have wall pegs for cover/sight blocking on the way to the teleporter- which teleports to the center. Main halls split into the grayed out halls, where players can climb and rush to the next hall. Within that space are pits with ladders; I'm thinking that it could a)be an extra precaution for players to look out for so that they don't get trapped and b) Victims can use it as a hiding hole to escape the Killer during hectic chases. 
+
+The gray lines with the question marks is me putting down a possible alternate route that has the gray halls meet the center and allow players to drop in. And as a means to help differentiate the halls, I might make each hall its own element. That way players can communicate more clearly/have a better sense of where they are at and going. Unless I want it to be more chaotic and make the players feel lost and more helpless by making things almost indistinguishable... 
+
+
 # 2/28/2020
 
 ***
