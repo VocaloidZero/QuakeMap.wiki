@@ -1,7 +1,7 @@
 # 3/1/2020
 
 ***
-* [2D Top Down Map] added!
+* [2D Top Down Map](https://github.com/VocaloidZero/QuakeMap/wiki/2D-Top-down-Map) added!
 ![First attempt](https://i.imgur.com/VC4nMtA.jpg)
 First map design. In middle where all paths meet is an open area with a lava pit that holds the round of ammo needed for the Killer. The main halls have wall pegs for cover/sight blocking on the way to the teleporter- which teleports to the center. Main halls split into the grayed out halls, where players can climb and rush to the next hall. Within that space are pits with ladders; I'm thinking that it could a)be an extra precaution for players to look out for so that they don't get trapped and b) Victims can use it as a hiding hole to escape the Killer during hectic chases. 
 
