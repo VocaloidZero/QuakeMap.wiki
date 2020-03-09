@@ -1,8 +1,8 @@
 # 3/8/2020
 
 ***
-* [2D Top Down Map](https://github.com/VocaloidZero/QuakeMap/wiki/2D-Top-down-Map) added!
-![First attempt](https://i.imgur.com/29PETPg.png)
+* [Teleports]
+![Teleporting Attempt](https://i.imgur.com/29PETPg.png)
 I know I wanted teleporters in the map but had no idea of how to control where they would lead. I put them in when still in the process of grayboxing and left them as walls until I was finished. Thankfully, another person knew how to deal with them so now I'm learning how to make these teleports functional.
 
 
