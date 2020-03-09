@@ -1,3 +1,11 @@
+# 3/9/2020
+
+***
+* Grayboxing Tour
+[Noel's Quake Map Graybox](https://www.youtube.com/watch?v=-lWq7oXY42o)
+Finished with grayboxing, so now here's a tour of the map thus far.
+
+
 # 3/8/2020
 
 ***
