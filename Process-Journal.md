@@ -1,32 +1,4 @@
-# 3/9/2020
-
-***
-* Map Graybox Video
-
-[Noel's Quake Map Graybox](https://www.youtube.com/watch?v=-lWq7oXY42o)
-
-Finished with grayboxing, so now here's a tour of the map thus far.
-
-
-# 3/8/2020
-
-***
-* Teleports
-![Teleporting Attempt](https://i.imgur.com/29PETPg.png)
-I know I wanted teleporters in the map but had no idea of how to control where they would lead. I put them in when still in the process of grayboxing and left them as walls until I was finished. Thankfully, another person knew how to deal with them so now I'm learning how to make these teleports functional.
-
-
-# 3/1/2020
-
-***
-* [2D Top Down Map](https://github.com/VocaloidZero/QuakeMap/wiki/2D-Top-down-Map) added!
-![First attempt](https://i.imgur.com/VC4nMtA.jpg)
-First map design. In middle where all paths meet is an open area with a lava pit that holds the round of ammo needed for the Killer. The main halls have wall pegs for cover/sight blocking on the way to the teleporter- which teleports to the center. Main halls split into the grayed out halls, where players can climb and rush to the next hall. Within that space are pits with ladders; I'm thinking that it could a)be an extra precaution for players to look out for so that they don't get trapped and b) Victims can use it as a hiding hole to escape the Killer during hectic chases. 
-
-The gray lines with the question marks is me putting down a possible alternate route that has the gray halls meet the center and allow players to drop in. And as a means to help differentiate the halls, I might make each hall its own element. That way players can communicate more clearly/have a better sense of where they are at and going. Unless I want it to be more chaotic and make the players feel lost and more helpless by making things almost indistinguishable... 
-
-
-# 2/28/2020
+# 2/28/2020 - Project Manifesto
 
 ***
 
@@ -34,6 +6,24 @@ The gray lines with the question marks is me putting down a possible alternate r
 
 I decided to go with a horror flick inspired design because I am a fan of watching my sister play Dead By Daylight and find the game play interesting. I thought to possibly go down the slasher film route, but then thought maybe the melee wouldn't do enough damage. The goal is to spark impulsive reactions from the victims so there needs to be a sense of urgency upon seeing the killer. At the same time, the killer should feel powerful and enjoy the reign of terror before they ultimately go down. 
 
-*Explain
--came up with a top down 2d map  -link
-*share insights of game design process/ideas 
+# 3/1/2020- Top Down Map Concept
+
+***
+[2D Top Down Map](https://github.com/VocaloidZero/QuakeMap/wiki/2D-Top-down-Map) added!
+![First attempt](https://i.imgur.com/VC4nMtA.jpg)
+First map design. In middle where all paths meet is an open area with a lava pit that holds the round of ammo needed for the Killer. The main halls have wall pegs for cover/sight blocking on the way to the teleporter- which teleports to the center. Main halls split into the grayed out halls, where players can climb and rush to the next hall. Within that space are pits with ladders; I'm thinking that it could a)be an extra precaution for players to look out for so that they don't get trapped and b) Victims can use it as a hiding hole to escape the Killer during hectic chases. 
+
+The gray lines with the question marks is me putting down a possible alternate route that has the gray halls meet the center and allow players to drop in. And as a means to help differentiate the halls, I might make each hall its own element. That way players can communicate more clearly/have a better sense of where they are at and going. Unless I want it to be more chaotic and make the players feel lost and more helpless by making things almost indistinguishable... 
+
+# 3/8/2020- Teleports
+
+***
+![Teleporting Attempt](https://i.imgur.com/29PETPg.png)
+I know I wanted teleporters in the map but had no idea of how to control where they would lead. I put them in when still in the process of grayboxing and left them as walls until I was finished. Thankfully, another person knew how to deal with them so now I'm learning how to make these teleports functional.
+
+# 3/9/2020- Map Tour
+
+***
+* [Noel's Quake Map Graybox](https://www.youtube.com/watch?v=-lWq7oXY42o)
+
+Finished with grayboxing, so now here's a tour of the map thus far.
