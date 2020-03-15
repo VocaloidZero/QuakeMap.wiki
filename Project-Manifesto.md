@@ -1,6 +1,6 @@
 # Bees Nest
 ## Current Manifesto 
-It is fight or flight in this catacomb! Bullets are scarce, a better gun even more so. Players have to be mindful of their resources least they get stuck with their melee weapon in the hectic bullet battle. Adding to that tension is the enclosed space of the map that allows players easy access away and to each other. 
+Bullets are scarce, a better gun even more so. Players have to be mindful of their resources least they get helplessly stuck with their melee weapon in the hectic bullet battle. Adding to that tension is the option for a more powerful weapon and the enclosed space that allows players easy access away/to each other. This weapon is on a long re-spawn timer and doubles as its ammo refill, so keep an eye on the bullet count. 
 
 ### Previous Manifesto
 ***
