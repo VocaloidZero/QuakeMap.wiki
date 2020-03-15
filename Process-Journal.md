@@ -34,4 +34,4 @@ Finished with grayboxing, so now here's a tour of the map thus far.
 
 * [Project Manifesto](https://github.com/VocaloidZero/QuakeMap/wiki/Project-Manifesto) 
 
-I found out I don't have the control I need in order to perform my original idea without modding. Instead of players starting out with axes, everyone will spawn with a gun. Ammo will be scarce but placed around the level and one nicer gun will be set on a long timer and will only be restocked in ammo upon pickup of the gun. I still want to tense and helpless feeling. 
+I found out I don't have the control I need in order to perform my original idea without modding. Instead of players starting out with axes, everyone will spawn with a gun. Ammo will be scarce but placed around the level and one nicer gun will be set on a long timer. Restocked ammo of the more powerful gun will only be issued upon pickup of the gun itself. This is so that not one player is constantly overpowered with the special item, allows a better chance for others to seek that gun as without dying constantly and frustratingly, and to keep with the theme of being mindful of limited resources. 
