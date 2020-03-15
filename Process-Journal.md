@@ -27,3 +27,11 @@ I know I wanted teleporters in the map but had no idea of how to control where t
 * [Noel's Quake Map Graybox](https://www.youtube.com/watch?v=-lWq7oXY42o)
 
 Finished with grayboxing, so now here's a tour of the map thus far.
+
+# 3/15/2020 - Updated Project Manifesto
+
+***
+
+* [Project Manifesto](https://github.com/VocaloidZero/QuakeMap/wiki/Project-Manifesto) 
+
+I found out I don't have the control I need in order to perform my original idea without modding. Instead of players starting out with axes, everyone will spawn with a gun. Ammo will be scarce but placed around the level and one nicer gun will be set on a long timer and will only be restocked in ammo upon pickup of the gun. I still want to tense and helpless feeling. 
