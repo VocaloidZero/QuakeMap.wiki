@@ -45,3 +45,9 @@ After 3 playtesters played through my level, I gave them a form that had a list 
 I noticed spawn is the lowest of all scores. Again, no surprise there. I feel as if axes were the primary weapon like I intended, there would be less immediate danger. The switch to all guns requires that I change spawns to more remote locations. At the very least not all starting in the same small room, which invited quick and easy kills. 
 
 The next lowest scores was the ease in finding pickups. There was only one in the level because there was to be only one Killer previously. I asked players if I should leave that one and have it on a short timer or leave the long timer and add more ammo. I still want to keep with the theme of tension and helplessness so maybe limiting certain resources to force players into being mindful of their current ammo if they don't want to sit on edge with an ax while the next ammo pack spawns.
+
+# 3/18/2020- Playing With Textures
+
+***
+![](https://i.imgur.com/0ZQM9Fa.jpg)
+In the hectic state of things right now with the Coronavirus, I thought I'd sit down and work with something simple like texturing. I wanted to do a catacomb-like theme, so I added earthy/rock textures. I wanted to add the vine wall texture everywhere to give it that old, decrepit feel but looked more vein looking, so I decided to use it as the textures for the pillars to accent the place. 
