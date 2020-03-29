@@ -55,7 +55,7 @@ In the hectic state of things right now with the Coronavirus, I thought I'd sit 
 # 3/29/2020- Pillars
 
 ***
-![](https://imgur.com/PmD5WzW)
+![](https://i.imgur.com/PmD5WzW.jpg)
 Populating the main room with more pillars to add to the feel of the catacomb environment and serve as cover. I had fun attempting to make some of them look worn down or turned to rubble. 
 
 I also added a hallway that connects two of the main hallways as a test. My concern is that it adds too much space to the map that will make it more difficult to find players. Additionally, these seem pretty long and may feel unfair to players who get trapped there. If I were to continue down this route, I may have to find away to add another hall connecting the main room to this additional hallway.
