@@ -51,3 +51,11 @@ The next lowest scores was the ease in finding pickups. There was only one in th
 ***
 ![](https://i.imgur.com/0ZQM9Fa.jpg)
 In the hectic state of things right now with the Coronavirus, I thought I'd sit down and work with something simple like texturing. I wanted to do a catacomb-like theme, so I added earthy/rock textures. I wanted to add the vine wall texture everywhere to give it that old, decrepit feel but looked more vein looking, so I decided to use it as the textures for the pillars to accent the place. 
+
+# 3/29/2020- Pillars
+
+***
+![](https://imgur.com/PmD5WzW)
+Populating the main room with more pillars to add to the feel of the catacomb environment and serve as cover. I had fun attempting to make some of them look worn down or turned to rubble. 
+
+I also added a hallway that connects two of the main hallways as a test. My concern is that it adds too much space to the map that will make it more difficult to find players. Additionally, these seem pretty long and may feel unfair to players who get trapped there. If I were to continue down this route, I may have to find away to add another hall connecting the main room to this additional hallway.
