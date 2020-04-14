@@ -59,3 +59,10 @@ In the hectic state of things right now with the Coronavirus, I thought I'd sit 
 Populating the main room with more pillars to add to the feel of the catacomb environment and serve as cover. I had fun attempting to make some of them look worn down or turned to rubble. 
 
 I also added a hallway that connects two of the main hallways as a test. My concern is that it adds too much space to the map that will make it more difficult to find players. Additionally, these seem pretty long and may feel unfair to players who get trapped there. If I were to continue down this route, I may have to find away to add another hall connecting the main room to this additional hallway.
+
+# 4/14/2020- Fixing Portal Textures
+
+***
+![](https://i.imgur.com/qGsRFff.jpg)
+Something that was always bothering me was the portal texture; I applied it to the block that was being used to teleport the player in and out but would find that it would disappear in game and make the gate lead to nowhere. I was stumped on it for a while until I ways playtesting another's map and they had the texture up just fine. Ian let me in on a simple fix: add another block with the teleport texture behind the one being used to ACTUALLY teleport.
+
