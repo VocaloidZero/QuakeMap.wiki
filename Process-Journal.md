@@ -66,3 +66,10 @@ I also added a hallway that connects two of the main hallways as a test. My conc
 ![](https://i.imgur.com/qGsRFff.jpg)
 Something that was always bothering me was the portal texture; I applied it to the block that was being used to teleport the player in and out but would find that it would disappear in game and make the gate lead to nowhere. I was stumped on it for a while until I ways playtesting another's map and they had the texture up just fine. Ian let me in on a simple fix: add another block with the teleport texture behind the one being used to ACTUALLY teleport.
 
+# 4/14/2020- Hall Flipping
+
+***
+![](https://i.imgur.com/UQx5KIf.jpg)
+The last playtest provided me with feedback that suggested how I might better my level layout; something I was having trouble with. While all the questions provided insight, the written long answers is what I found the most helpful. Players wanted all the halls to connect but adding additional halls would've made the level too big and taken more time away from the center of the map- which players unanimously enjoyed the most. In the comment, a few players felt that the long hall steaming directly out from the main area offered cheap shots and took them too far out of the preferred area.
+
+So, to fix this, one player suggested that I make the halls parallel to the center room. I thought this was nice because it a) fixes all the halls connecting and b) fixes the issue of getting scoped from so far due to the linear nature of the previous layout.
